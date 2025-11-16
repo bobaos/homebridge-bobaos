@@ -24,6 +24,6 @@
   "dependencies": {
     "bobaos.sub": "^2.0.4",
     "color-convert": "^1.9.3",
-    "js-yaml": "^3.13.1"
+    "js-yaml": "^4.1.1"
   }
 }
